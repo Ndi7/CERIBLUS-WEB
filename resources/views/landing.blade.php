@@ -338,7 +338,7 @@
                     Bantuan
                 </a>
 
-                <a href="#masuk"
+                <a href="{{ route('login') }}"
                    class="btn-animate bg-[#173f2d] text-white px-8 py-3.5 rounded-xl shadow-sm">
                     Masuk
                 </a>
@@ -463,7 +463,7 @@
             <!-- BUTTON -->
             <div class="mt-9 hero-button">
 
-                <a href="#program"
+                <a href="{{ route('login') }}"
                    class="btn-animate inline-flex items-center gap-3
                           bg-[#286b50] hover:bg-[#174c36]
                           text-white font-bold text-lg
